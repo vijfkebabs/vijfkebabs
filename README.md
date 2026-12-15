@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vijfkebabs/vijfkebabs/main/assets/fastfetch.svg?v=2" alt="Vijfkebabs fastfetch">
+  <img src="./assets/fastfetch.svg" alt="Vijfkebabs fastfetch">
 </p>
 
 <p align="center">
